@@ -1,0 +1,44 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f0f0;
+    font-family: sans-serif;
+}
+
+#timer-container {
+    text-align: center;
+    padding: 40px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+#timer-display {
+    font-size: 80px;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+#buttons button {
+    font-size: 18px;
+    padding: 10px 20px;
+    margin: 0 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    color: white;
+}
+
+#start-btn {
+    background-color: #4CAF50; /* Green */
+}
+
+#stop-btn {
+    background-color: #f44336; /* Red */
+}
+
+#reset-btn {
+    background-color: #2196F3; /* Blue */
+}
